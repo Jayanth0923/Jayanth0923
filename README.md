@@ -1,115 +1,138 @@
 <div align="center">
 
-<img src="https://ferrypot.in/Transparent_croped.png" width="120" alt="FerryPot Logo" />
+# Hi, I'm Mudduluru Jayanth 👋
 
-# Mudduluru Jayanth · Jayy
+### Front-End Developer · UI/UX Designer · SAP ABAP Cloud Certified
 
-### Android Developer · UI/UX Designer · SAP ABAP Cloud Certified
-
-*"I don't just learn. I build, publish, and prove it — that's the FerryPot way."*
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-ferrypot.in-black?style=for-the-badge)](https://ferrypot.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-muddulurujayanth-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muddulurujayanth)
 [![GitHub](https://img.shields.io/badge/GitHub-Jayanth0923-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jayanth0923)
 [![Email](https://img.shields.io/badge/Email-jayanthmuddulurt2004@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jayanthmuddulurt2004@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ferrypot.in-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://jayanth.ferrypot.in)
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-I'm **Jayy** — a final-year Computer Science student at **RMKCET, Tamil Nadu** and the founder of **[FerryPot Dev Studio](https://ferrypot.in)**, a one-person studio based in Tirupati, Andhra Pradesh.
+I'm a final-year **Computer Science & Engineering** student at **R.M.K College of Engineering and Technology**, Tamil Nadu. I'm passionate about building clean, responsive web interfaces and designing user-friendly digital experiences.
 
-I build **Android apps**, design in **Figma**, run **ML models**, and write **SAP ABAP Cloud**. I don't just take courses — I ship products to real users. FerryPot Studio is where ideas become downloadable apps.
-
-```bash
-jayy@ferrypot ~ % whoami
-Mudduluru Jayanth · Android Dev · UI/UX · SAP Certified
-
-jayy@ferrypot ~ % ls apps/
-BudgetBee/  MemoDate/  NearNode/
-
-jayy@ferrypot ~ % git status
-On branch main · 3 apps published · always building
-```
+- 🎓 Graduating in **June 2026**
+- 💻 Focused on **Front-End Development** and **UI/UX Design**
+- 🏢 SAP Certified in **ABAP Cloud Backend Development**
+- 📍 Based in **Tirupati, Andhra Pradesh**
 
 ---
 
-## 🛠️ Skills & Tools
+## 🎓 Education Journey
 
-### Languages & Frameworks
+### 🏫 10th Grade — JCR's Chaitanya E.M High School
+📍 Tirupati, Andhra Pradesh · **May 2020**
+- Percentage: **73%**
+
+---
+
+### 🏫 12th Grade (Intermediate) — Viswasai Jr. College
+📍 Tirupati, Andhra Pradesh · **May 2022**
+- Percentage: **70%**
+
+---
+
+### 🎓 B.E. Computer Science & Engineering — R.M.K College of Engineering and Technology
+📍 Tiruvallur, Tamil Nadu · **June 2026** *(Final Year)*
+- CGPA: **7.20**
+- Focus areas: Front-End Development, UI/UX Design, Backend Systems, Machine Learning
+
+---
+
+## 🛠️ Skills
+
+### Languages & Frontend
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 
-### Design & UX
+### Design
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![UI/UX](https://img.shields.io/badge/UI%2FUX_Design-blueviolet?style=flat)
 ![Wireframing](https://img.shields.io/badge/Wireframing-grey?style=flat)
 ![Prototyping](https://img.shields.io/badge/Prototyping-grey?style=flat)
 
-### Cloud, Data & Enterprise
+### Databases & Cloud
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![SAP ABAP](https://img.shields.io/badge/SAP_ABAP_Cloud-0FAAFF?style=flat&logo=sap&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat)
 
 ### Tools
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=android-studio&logoColor=white)
 
 ---
 
-## 🚀 Projects
+## 📁 Projects
 
-### 📱 Live on Google Play
-
-| App | Description | Stack |
-|-----|-------------|-------|
-| [🐝 **BudgetBee**](https://budgetbee.ferrypot.in) | Smart finance tracker — barcode scanning, Firebase sync, monthly Excel export | Android · Firebase · TypeScript |
-| [📓 **MemoDate**](https://memodate.ferrypot.in) | Private digital journal that syncs to Google Drive. Your memories, zero servers in between | Android · Drive API |
-| [📡 **NearNode**](https://nearnode.ferrypot.in) *(Experimental)* | Off-grid P2P mesh messenger — AES-256 encrypted, BLE + Wi-Fi Direct, zero internet required | Flutter · AES-256 · P2P |
-
-### 💻 Development & ML Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [⚡ **EV Battery Life Predictor**](https://github.com/Jayanth0923/Ev_battery) | Ensemble ML model predicting Remaining Useful Life (RUL) of EV batteries using NASA dataset. Includes dynamic pricing algorithm + Flask deployment | Python · XGBoost · Random Forest · Flask |
-| [🔐 **Cipher Toolkit**](https://github.com/Jayanth0923/Cipher-Toolkit) | Encryption/decryption toolkit built in JavaScript — logic-first, security-focused | JavaScript |
-| [💬 **Chatting Application**](https://github.com/Jayanth0923/Chatting-Application) | Real-time encrypted chat app with robust user authentication | React.js · Firebase |
-| [🎓 **College Website**](https://github.com/Jayanth0923/College-website) | Fully responsive college website built during an internal hackathon | HTML · CSS · JavaScript |
-| [📝 **Blog App**](https://github.com/Jayanth0923/Blog_app) | Clean, functional blogging application | HTML |
-
-### 🎨 UI/UX Design Projects
-
-| Project | Description | Tools |
-|---------|-------------|-------|
-| [💰 **MyBudget App**](https://github.com/Jayanth0923/Budgetbee-by-Ferrypot) | Complete UX prototype for a personal finance management app — research to prototyping | Figma · UX Research |
-| **E-Commerce Interface** | Full shopping UI with end-to-end UX flow and wireframes | Figma · Wireframing |
-
-### 🏢 SAP / Enterprise
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **Unmanaged RAP Sales Order App** | SAP Fiori Sales Order Management with CRUD, draft functionality, and parent-child associations via OData V4 | SAP ABAP Cloud · RAP · CDS Views · OData V4 |
+### 🌐 College Website Development *(2023)*
+> Developed a fully responsive college website during an internal hackathon.
+- Built with **HTML, CSS, JavaScript**
+- Focused on clean layout, navigation, and accessibility
+- Collaborative team project — honed front-end and problem-solving skills
+- 🔗 [View Repository](https://github.com/Jayanth0923/College-website)
 
 ---
 
-## 🏆 Achievements & Certifications
+### 💬 Encrypted Chat Application *(2024)*
+> Full-stack real-time chat app with end-to-end encryption and user authentication.
+- Built with **React.js and Firebase**
+- Includes robust user authentication and secure messaging
+- 🔗 [View Repository](https://github.com/Jayanth0923/Chatting-Application)
 
-```
-🥇  SAP Certified Backend Developer — ABAP Cloud          (2026)
-🤖  Attended AI Workshop at IIT Madras                    (2023)
-⚔️  Participated in Internal Hackathon — RMKCET            (2023)
-```
+---
+
+### 🔐 Cipher Toolkit *(2024)*
+> Encryption and decryption toolkit focused on logic building and secure data concepts.
+- Built with **JavaScript**
+- Hands-on experience with security algorithms and data handling
+- 🔗 [View Repository](https://github.com/Jayanth0923/Cipher-Toolkit)
+
+---
+
+### 💰 MyBudget – UX Design Project *(2025)*
+> Complete UX prototype for a personal finance management mobile app.
+- Designed in **Figma** following a full UX research-to-prototype workflow
+- Features: expense tracking, monthly budgets, spending insights
+- 🔗 [View Repository](https://github.com/Jayanth0923/Budgetbee-by-Ferrypot)
+
+---
+
+### ⚡ EV Battery Life Prediction & Dynamic Pricing *(2026)*
+> ML model predicting Remaining Useful Life (RUL) of EV batteries with a Flask web app.
+- Built with **Python, XGBoost, Random Forest, Flask**
+- Used the NASA Lithium-ion dataset; reduced MAE and MSE vs baseline
+- Dynamic pricing algorithm based on battery health
+- 🔗 [View Repository](https://github.com/Jayanth0923/Ev_battery)
+
+---
+
+### 🏢 SAP Fiori Sales Order App *(2026)*
+> Enterprise-grade Sales Order Management app using SAP ABAP RAP Unmanaged Scenario.
+- Built with **SAP ABAP Cloud, CDS Views, OData V4, SAP Fiori**
+- CRUD operations, draft functionality, parent-child associations
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **SAP Certified Backend Developer – ABAP Cloud** *(2026)*
+- 🤖 **Attended AI Workshop at IIT Madras** *(2023)*
+- ⚔️ **Participated in Internal Hackathon – RMKCET** *(2023)*
+
+---
+
+## 📜 Certifications
 
 | Certificate | Issuer |
 |-------------|--------|
@@ -121,7 +144,7 @@ On branch main · 3 apps published · always building
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -133,39 +156,24 @@ On branch main · 3 apps published · always building
 
 ---
 
-## 🗺️ My Journey
+## 🗺️ My Learning Journey
 
 ```
-2022 ───▶ Started CS at RMKCET — first line of code
-2023 ───▶ College Website Hackathon · AI Workshop at IITM
-2024 ───▶ Cipher Toolkit · E-Commerce UI Design in Figma
-2025 ───▶ BudgetBee & MemoDate go live on Google Play
-2026 ───▶ SAP ABAP Cloud Certified · NearNode ships · FerryPot Studio launches
+2020 ──▶ Completed 10th Grade · JCR's Chaitanya, Tirupati         [73%]
+2022 ──▶ Completed 12th Grade · Viswasai Jr. College, Tirupati    [70%]
+2022 ──▶ Joined B.E. CSE at RMKCET, Tamil Nadu
+2023 ──▶ Built College Website · Attended AI Workshop at IITM
+2024 ──▶ Encrypted Chat App · Cipher Toolkit
+2025 ──▶ MyBudget UX Design Prototype
+2026 ──▶ EV Battery ML Project · SAP ABAP Cloud Certified · Graduating 🎓
 ```
-
----
-
-## 📬 Let's Connect
-
-<div align="center">
-
-| Platform | Link |
-|----------|------|
-| 🌐 Portfolio | [ferrypot.in](https://ferrypot.in) |
-| 👤 Personal Site | [jayanth.ferrypot.in](https://jayanth.ferrypot.in) |
-| 💼 LinkedIn | [muddulurujayanth](https://linkedin.com/in/muddulurujayanth) |
-| 📧 Email | [jayanthmuddulurt2004@gmail.com](mailto:jayanthmuddulurt2004@gmail.com) |
-| 📞 Phone | +91 9494 404 982 |
-| 📍 Location | Tirupati, Andhra Pradesh · Remote Worldwide |
-
-</div>
 
 ---
 
 <div align="center">
 
-*Open to Freelance · Internships · App Dev · UI/UX · Full-stack roles*
+📍 Tirupati, Andhra Pradesh · Open to Internships & Opportunities
 
-**© 2026 FerryPot Dev Studio · Mudduluru Jayanth**
+**📧 jayanthmuddulurt2004@gmail.com · 📞 +91 9494 404 982**
 
 </div>
